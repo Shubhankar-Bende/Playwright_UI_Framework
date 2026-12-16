@@ -1,7 +1,6 @@
-import {test, expect} from "@playwright/test";
+import { test, expect } from "@playwright/test";
 
-test ("To verify Parabank title", async ({page}) => {
-
-await page.goto("https://parabank.parasoft.com/");
-await expect(page).toHaveTitle ("ParaBank | Welcome | Online Banking");
+test("Verify ParaBank home page loads with expected title", async ({ page }) => {
+  await page.goto("/");
+  await expect(page).toHaveTitle("ParaBank | Welcome | Online Banking");
 });
